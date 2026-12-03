@@ -6,7 +6,7 @@ subtitle: <a href="https://www.zju.edu.cn/">Zhejiang University</a> · <a href="
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: person.png
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Looking forward to collaborating with you!</p>
