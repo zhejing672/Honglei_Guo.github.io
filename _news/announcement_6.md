@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper, *OpFlow: Learning Opportunity-Conditioned Choice Potentials for Robust OD Flow Prediction*, is available on [arXiv](https://arxiv.org/abs/2607.03200).
+We posted _OpFlow: Learning Opportunity-Conditioned Choice Potentials for Robust OD Flow Prediction_ on [arXiv](https://arxiv.org/abs/2607.03200).

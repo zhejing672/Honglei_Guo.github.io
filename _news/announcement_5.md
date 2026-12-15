@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper, *Empowering Multi-Robot Cooperation via Sequential World Models*, was accepted to [ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/16415eed5a0a121bfce79924db05d3fe-Abstract-Conference.html).
+Our paper _Empowering Multi-Robot Cooperation via Sequential World Models_ was accepted at [ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/16415eed5a0a121bfce79924db05d3fe-Abstract-Conference.html).

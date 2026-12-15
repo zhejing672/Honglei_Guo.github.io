@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper, *Short-Term Photovoltaic Power Forecasting Based on Patch-Transformer Model*, was published at [China Automation Congress 2024](https://www.proceedings.com/content/078/078758webtoc.pdf).
+Our paper _Short-Term Photovoltaic Power Forecasting Based on Patch-Transformer Model_ appeared in the [China Automation Congress 2024 proceedings](https://www.proceedings.com/content/078/078758webtoc.pdf).

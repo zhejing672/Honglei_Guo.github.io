@@ -1,128 +1,61 @@
 cv:
   name: Honglei Guo
-  label: First-Year Joint PhD Student in Artificial Intelligence
-  email: guohonglei@bigai.ai
+  label: First-year Ph.D. student in Artificial Intelligence
   location: Hangzhou, Zhejiang, China
-  image: ""
-  summary: |
-    <div><style>
-    .cv .card .list-group-item:has(.date-column) {
-      list-style: none;
-    }
-    .cv .card .list-group-item > .row:has(> .date-column) {
-      display: grid;
-      grid-template-columns: 160px minmax(0, 1fr);
-      gap: 1rem;
-      margin: 0;
-    }
-    .cv .card .list-group-item > .row:has(> .date-column) > div {
-      width: 100%;
-      max-width: 100%;
-      min-width: 0;
-      padding: 0;
-    }
-    .cv .card .list-group-item .date-column .table-cv {
-      table-layout: fixed;
-      width: 100%;
-      margin: 0;
-    }
-    .cv .card .list-group-item .date-column .table-cv td {
-      border: 0;
-      padding: 0;
-    }
-    .cv .card .list-group-item .date-column .location {
-      white-space: normal;
-      overflow-wrap: break-word;
-      line-height: 1.4;
-      margin: 0.5rem 0 0;
-    }
-    .cv .card .list-group-item .date-column .badge {
-      align-items: center;
-      background: #fff !important;
-      background-color: #fff !important;
-      border: 0 !important;
-      border-radius: 0;
-      box-sizing: border-box;
-      box-shadow: none !important;
-      display: inline-flex;
-      height: 160px;
-      justify-content: center;
-      min-width: 160px !important;
-      outline: none;
-      padding: 16px !important;
-      vertical-align: top !important;
-      width: 160px;
-    }
-    .cv .card .list-group-item .date-column .badge img {
-      display: block !important;
-      height: 112px !important;
-      margin: 0 !important;
-      object-fit: contain;
-      width: 112px !important;
-    }
-    @media (max-width: 575.98px) {
-      .cv .card .list-group-item > .row:has(> .date-column) {
-        grid-template-columns: minmax(0, 1fr);
-      }
-      .cv .card .list-group-item > .row > .date-column {
-        width: 160px;
-      }
-    }
-    </style></div>
-
-    First-year Ph.D. student jointly trained by the College of Artificial Intelligence at Zhejiang University and BIGAI (Beijing Institute for General Artificial Intelligence), advised by Prof. Guochuan Zhang and mentored at BIGAI by Yuhan Zhao. My research focuses on time series forecasting, game theory, multi-agent systems, and embodied AI.
-
+  summary: >-
+    I study how people and robots cooperate and compete. My research draws on game theory
+    and multi-agent reinforcement learning, with applications in public policy and embodied AI.
+    I also work on time series forecasting for solar power.
   social_networks:
-    - network: Google Scholar
-      username: Ou__owwAAAAJ
     - network: GitHub
       username: Honglei-Guo
 
+  institutions:
+    zju:
+      name: Zhejiang University
+      url: https://www.zju.edu.cn/english/
+      location: Hangzhou, Zhejiang, China
+      logo: zjuicon.png
+    bigai:
+      name: Beijing Institute for General Artificial Intelligence (BIGAI)
+      url: https://bigai.ai/
+      location: Beijing, China
+      logo: bigaiicon.png
+    cugb:
+      name: China University of Geosciences, Beijing
+      url: https://en.cugb.edu.cn/
+      location: Beijing, China
+      logo: cugbicon.png
+    casia:
+      name: Institute of Automation, Chinese Academy of Sciences
+      location: Beijing, China
+      logo: casiaicon.png
+
   sections:
     Education:
-      - institution: Zhejiang University
-        location: Hangzhou, Zhejiang, China
-        url: https://www.zju.edu.cn/english/
-        area: Artificial Intelligence
-        studyType: PhD · 2026–Present
-        end_date: Present
-        date: "<span style='display:none'>2026</span><img src='../assets/img/affiliations/zjuicon.png' alt='Zhejiang University logo' style='width:3.5rem;height:3.5rem;display:block;'>"
+      - institution: zju
+        position: Ph.D. student, College of Artificial Intelligence
+        date: 2026–present
         highlights:
-          - "Advisor: Professor Guochuan Zhang."
-
-      - institution: Beijing Institute for General Artificial Intelligence (BIGAI)
-        location: Beijing, China
-        url: https://bigai.ai/
-        area: Social Intelligence
-        studyType: Joint PhD Training · 2025–Present
-        end_date: Present
-        date: "<span style='display:none'>2025</span><img src='../assets/img/affiliations/bigaiicon.png' alt='BIGAI logo' style='width:3.5rem;height:3.5rem;display:block;'>"
+          - Advised by Prof. Guochuan Zhang.
+      - institution: bigai
+        position: Joint doctoral training, Social Intelligence Department
+        date: 2025–present
         highlights:
-          - "Jointly trained with BIGAI, Social Intelligence Department; BIGAI mentor: Yuhan Zhao."
-
-      - institution: China University of Geosciences, Beijing
-        location: Beijing, China
-        url: https://en.cugb.edu.cn/
-        area: Electrical Engineering and Automation
-        studyType: Bachelor of Engineering · Expected Jun 2026
-        date: "<span style='display:none'>2026</span><img src='../assets/img/affiliations/cugbicon.png' alt='China University of Geosciences, Beijing logo' style='width:3.5rem;height:3.5rem;display:block;'>"
+          - Mentored by Yuhan Zhao.
+      - institution: cugb
+        position: B.Eng. in Electrical Engineering and Automation
+        date: June 2026
         highlights:
-          - Graduated in June 2026.
-          - "GPA: 3.8/4.0; average score: 92.32/100; major and overall rank: 2/33."
-          - "Advisor: Ling Bu."
+          - Advised by Ling Bu.
+          - GPA 3.8/4.0 · Average 92.32/100 · Ranked 2nd of 33 both in my major and overall.
 
     Experience:
-      - company: Beijing Institute for General Artificial Intelligence (BIGAI)
-        position: Research Intern, Social Intelligence Department · Oct 2025–Jun 2026
-        location: Beijing, China
-        start_date: "<span style='display:none'>2025"
-        end_date: "2026</span><img src='../assets/img/affiliations/bigaiicon.png' alt='BIGAI logo' style='width:3.5rem;height:3.5rem;display:block;'>"
+      - institution: bigai
+        position: Research intern, Social Intelligence Department
+        date: Oct 2025–Jun 2026
         highlights:
-          - Conducted research on multi-agent learning and social intelligence.
-          - "Mentor: Yuhan Zhao."
-
-      - company: National Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences
-        position: Research Intern · May 2024–Aug 2025
-        location: Beijing, China
-        start_date: "<span style='display:none'>2024"
-        end_date: "2025</span><img src='../assets/img/affiliations/casiaicon.png' alt='CASIA logo' style='width:3.5rem;height:3.5rem;display:block;'>"
+          - Studied multi-agent learning and social intelligence with Yuhan Zhao.
+      - institution: casia
+        position: Research intern, National Key Laboratory of Multimodal Artificial Intelligence Systems
+        date: May 2024–Aug 2025

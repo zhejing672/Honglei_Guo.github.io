@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper, *Learning Long-Term Educational Investment Policies under Residential Sorting*, is available on [arXiv](https://arxiv.org/abs/2608.07295).
+Our preprint _Learning Long-Term Educational Investment Policies under Residential Sorting_ is available on [arXiv](https://arxiv.org/abs/2608.07295).

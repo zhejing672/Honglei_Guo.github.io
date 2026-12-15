@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper, *Hierarchical Multiagent Reinforcement Learning for Multi-Group Tax Game*, is available on [arXiv](https://arxiv.org/abs/2605.04741).
+Our preprint _Hierarchical Multiagent Reinforcement Learning for Multi-Group Tax Game_ is available on [arXiv](https://arxiv.org/abs/2605.04741).

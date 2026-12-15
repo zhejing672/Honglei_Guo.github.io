@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper, *Hierarchical Defense in Leader--Defender--Attacker Games: Nested Equilibria and Receding-Horizon Control*, is available on [arXiv](https://arxiv.org/abs/2610.09428).
+We posted our preprint _Hierarchical Defense in Leader–Defender–Attacker Games: Nested Equilibria and Receding-Horizon Control_ on [arXiv](https://arxiv.org/abs/2610.09428).

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper, *Integrating Trajectory Data and Demographic Characteristics: A Trajectory Semantic Model for Predicting Travel Flow and Conducting Interaction Analysis*, was published in the [International Journal of Digital Earth](https://doi.org/10.1080/17538947.2024.2392842).
+The [International Journal of Digital Earth](https://doi.org/10.1080/17538947.2024.2392842) published our study of how trajectory and demographic data can help predict travel flows.
