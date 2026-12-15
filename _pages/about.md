@@ -30,6 +30,7 @@ permalink: /
         I earned my bachelor’s degree from <a href="{{ site.data.cv.cv.institutions.cugb.url }}">China University of Geosciences, Beijing</a>,
         where <strong>Ling Bu</strong> was my advisor.
       </p>
+      <p>I’m always happy to discuss research ideas and explore potential collaborations.</p>
     </div>
     <div class="profile-links">
       <a href="mailto:{{ site.data.socials.email }}">
